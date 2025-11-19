@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title>Acta de Entrega</title>
+		<style type="text/css">
+			html, body {
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			height: 100%;
+			font-family: Arial, sans-serif;
+			font-size: 7px;
+			}
+			table {
+			width: 100%;
+			border-collapse: collapse;
+			}
+			td, th {
+			padding: 3px;
+			border: 1px solid #000;
+			text-align: center;
+			vertical-align: middle;
+			font-size: 7px;
+			font-weight: bold;
+			}
+			b {
+			font-weight: bold;
+			}
+		</style>
+	</head>
+
+	<body>
+		<table>
+			<tr>
+				<td colspan="7" rowspan="3"> <img src="{{ logo1Base64 }}" width="75" height="35"> </td>
+				<td colspan="6"><b>INSTITUTO NACIONAL DE ESTADISTICA PROYECTO CA</b></td>
+				<td colspan="7" rowspan="3"><img src="{{ logo2Base64 }}" width="75" height="35"></td>
+			</tr>
+			<tr>
+				<td colspan="6" bgcolor="#E2F0D9"><b>ACTA DE ENTREGA DE CAJAS CENSALES</b></td>
+			</tr>
+			<tr>
+				<td colspan="6"><b>CA 2025 - PRUEBA EXPERIMENTAL</b></td>
+			</tr>
+			<tr>
+				<td colspan="20" bgcolor="#E2F0D9"><b>DATOS</b></td>
+			</tr>
+			<tr>
+				<td colspan="7" bgcolor="#FBE5D6"><b>AREA</b></td>
+				<td colspan="7">AREA DE PRODUCCIÓN</td>
+				<td colspan="6" bgcolor="#FBE5D6"><b>FECHA</b></td>
+			</tr>
+			<tr>
+				<td colspan="7" bgcolor="#FBE5D6"><b>ALMACEN</b></td>
+				<td colspan="7">ALMACÉN NACIONAL</td>
+				<td colspan="6">{{ fecha }} - {{ hora }}</td>
+			</tr>
+			<tr>
+				<td colspan="20" bgcolor="#E2F0D9"><b>RESPONSABLES</b></td>
+			</tr>
+			<tr>
+				<td colspan="8" bgcolor="#FBE5D6"><b>RESPONSABLE DE ENTREGA</b></td>
+				<td colspan="12">{{ encargado_almacen }}</td>
+			</tr>
+			<tr>
+				<td colspan="8" bgcolor="#FBE5D6"><b>RESPONSABLE DE RECEPCIÓN</b></td>
+				<td colspan="12">{{ encargado_produccion }}</td>
+			</tr>
+			<tr>
+				<td colspan="20" bgcolor="#E2F0D9"><b>DESCRIPCIÓN DE LOS DOCUMENTOS</b></td>
+			</tr>
+			<tr>
+				<td colspan="2" bgcolor="#E2F0D9"><b>NRO.</b></td>
+				<td colspan="4" bgcolor="#E2F0D9"><b>CÓDIGO AG</b></td>
+				<td colspan="4" bgcolor="#E2F0D9"><b>SALIDA DE ALMACÉN</b></td>
+				<td colspan="4" bgcolor="#E2F0D9"><b>INGRESO DE ALMACÉN</b></td>
+				<td colspan="6" bgcolor="#E2F0D9"><b>OBSERVACIONES</b></td>
+			</tr>
+			<%= materiales %>
+			<tr>
+				<td colspan="20" bgcolor="#E2F0D9"><b>DETALLE</b></td>
+			</tr>
+			<tr>
+			<td colspan="20" style="border-bottom: 1px solid #000; height: 5px;"></td>
+			</tr>
+			<tr>
+			<td colspan="20" style="border-bottom: 1px solid #000; height: 5px;"></td>
+			</tr>
+			<tr>
+			<td colspan="20" style="border-bottom: 1px solid #000; height: 5px;"></td>
+			</tr>
+			<tr>
+			<td colspan="20" style="border-bottom: 1px solid #000; height: 5px;"></td>
+			</tr>
+			<tr>
+			<td colspan="20" bgcolor="#E2F0D9"><b>FIRMAS DE ENTREGA</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" height="50" style="border-bottom: 1px solid #000; border-right: 1px solid #000;"></td>
+			<td colspan="10" height="50" style="border-bottom: 1px solid #000;"></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ACLARACIÓN DE FIRMA</b></td>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ACLARACIÓN DE FIRMA</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#FBE5D6"><b>{{ encargado_almacen }}</b></td>
+			<td colspan="10" bgcolor="#FBE5D6"><b>{{ encargado_produccion }}</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ENCARGADO DE ALMACÉN</b></td>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ENCARGADO DE PRODUCCIÓN</b></td>
+			</tr>
+			<tr>
+			<td colspan="20" bgcolor="#E2F0D9"><b>FIRMAS DE ENTREGA</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" height="50" style="border-bottom: 1px solid #000; border-right: 1px solid #000;"></td>
+			<td colspan="10" height="50" style="border-bottom: 1px solid #000;"></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ACLARACIÓN DE FIRMA</b></td>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ACLARACIÓN DE FIRMA</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#FBE5D6"><b>{{ encargado_almacen }}</b></td>
+			<td colspan="10" bgcolor="#FBE5D6"><b>{{ encargado_distribucion }}</b></td>
+			</tr>
+			<tr>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ENCARGADO DE ALMACÉN</b></td>
+			<td colspan="10" bgcolor="#E2F0D9"><b>ENCARGADO DE DISTRIBUCION</b></td>
+			</tr>
+		</table>
+	</body>
+
+</html>

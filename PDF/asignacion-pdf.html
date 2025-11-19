@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+
+    <style>
+    </style>
+</head>
+
+<body style="font-family: Arial, sans-serif; font-size: 6px; margin: 0; padding: 0; position: relative; min-height: 100vh;">
+
+    <table cellspacing="0" border="0" width="100%">
+        <tr>
+            <td align="center" width="25%">
+                <img src="{{ logo1Base64 }}" width="70" height="30">
+            </td>
+            <td align="center" width="50%">
+                <div style="font-family: Arial; font-size: 6px; font-weight: bold; text-align: center; line-height: 1.5;">
+                    ACTA DE ENTREGA DE MATERIALES<br>
+                    CENSO AGROPECUARIO<br>
+                    PRUEBA PILOTO
+                </div>
+            </td>
+            <td align="center" width="25%">
+                <img src="{{ logo2Base64 }}" width="70" height="30">
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+
+
+<!-- Datos de la asignación (mejorado y compatible con PDF) -->
+<div style="font-family: Arial, sans-serif; font-size: 6px; margin: 20px 0; padding: 10px; background-color: #f9f9f9; border: 1px solid #000;">
+    <table style="width: 100%; border-collapse: collapse;">
+        <tr>
+            <!-- Columna izquierda RESPONSABLE -->
+            <td style="width: 50%; padding-right: 10px; border-right: 1px solid #ccc; vertical-align: top;">
+                <div style="background-color: #ffffff; padding: 10px; font-weight: bold; color: #000; text-align: center; border: 1px solid #648f64; margin-bottom: 10px; font-weight: bold;">RESPONSABLE</div>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">DE:</strong> <span style="color: #000; font-weight: bold;">ÁREA DE LOGISTICA</span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">RESPONSABLE:</strong> <span style="color:#000; font-weight: bold;"><%= responsable_nombre %></span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">CARGO:</strong> <span style="color: #000; font-weight: bold;"><%= responsable_cargo %></span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">CARGO PRUEBA PILOTO:</strong> <span style="color: #000; font-weight: bold;"><%= responsable_cargo_silo %></span></p>
+            </td>
+
+            <!-- Columna derecha ASIGNADO -->
+            <td style="width: 50%; padding-left: 10px; vertical-align: top;">
+                <div style="background-color: #ffffff; padding: 10px; font-weight: bold; color: #000; text-align: center; border: 1px solid #648f64; margin-bottom: 10px;">ASIGNADO</div>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">AL:</strong> <span style="color: #000; font-weight: bold;"><%= area %></span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">RESPONSABLE:</strong> <span style="color: #000; font-weight: bold"><%= usuario %></span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">CARGO:</strong> <span style="color: #000; font-weight: bold"><%= cargo %></span></p>
+                <p style="margin: 6px 0;"><strong style="color: #832a2a;">CARGO PRUEBA PILOTO:</strong> <span style="color: #000; font-weight: bold;"><%= cargo_silo %></span></p>
+
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+<div style="text-align: justify; font-size: 6px; color: #000000; margin-top: 10px; margin-bottom: 10px; font-weight: bold;">
+    En el departamento de  <%= departamento %>, <%= fecha %> El Área de Logistica Nacional del Censo Agropecuario del Instituto Nacional de Estadística, realiza la ASIGNACION 
+    al Sr./Sra, <%= usuario %>, con C.I. <%= ci %> , Cargo: <%= cargo %>, Area: <%= area %>.
+</div>
+    
+    <br>
+
+    <%= materiales %>
+
+<!-- Sección de fecha -->
+<div style="text-align: left; font-family: Arial, sans-serif; font-size: 6px; font-weight: bold; margin-top: 8px;">
+    La Paz, <%= fecha %>
+</div>
+
+<!-- Sección de firmas -->
+<div style="width: 100%; font-family: Arial, sans-serif; font-size: 6px; font-weight: bold; margin-top: 5px;">
+    <div style="margin-bottom: 100px; text-align: center; margin-top: 20px; margin-bottom: 20px; padding: 5px; font-weight: bold; font-size: 7px; color: #000000; background-color: #dbf3c8; border-radius: 5px; width: fit-content; margin-left: auto; margin-right: auto;">
+        ASIGNACIÒN
+    </div>
+    <br><br><br><br><br>
+    <table style="width: 100%;">
+        <tr>
+            <!-- Firma del área logística a la izquierda -->
+            <td style="width: 50%; text-align: center; vertical-align: top;">
+                <div style="margin-bottom: 10px;">........................................................................</div>
+                <div>RESPONSABLE ÁREA LOGÍSTICA</div>
+                <div>Nombre: <%= responsable_nombre %></div>
+                <div>CI: <%= responsable_ci %></div>
+            </td>
+
+            <!-- Firma del usuario receptor a la derecha -->
+            <td style="width: 50%; text-align: center; vertical-align: top;">
+                <div style="margin-bottom: 10px;">........................................................................</div>
+                <div><%= area %></div>
+                <div><%= usuario %></div>
+                <div>CI: <%= ci %></div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+<!-- Sección de firmas -->
+<div style="width: 100%; font-family: Arial, sans-serif; font-size: 6px; font-weight: bold; margin-top: 10px;">
+    
+    <div style="margin-bottom: 100px; text-align: center; margin-top: 10px; margin-bottom: 20px; padding: 5px; font-weight: bold; font-size: 7px; color: #000000; background-color: #dbf3c8; border-radius: 5px; width: fit-content; margin-left: auto; margin-right: auto;">
+        DEVOLUCIÓN
+    </div>
+    <br><br><br><br><br>
+
+    <table style="width: 100%;">
+        <tr>
+            <!-- Firma del área logística a la izquierda -->
+            <td style="width: 50%; text-align: center; vertical-align: top; margin-top: 100px;">
+                <div style="margin-bottom: 10px;">........................................................................</div>
+                <div>RESPONSABLE ÁREA LOGÍSTICA</div>
+                <div>Nombre: <%= responsable_nombre %></div>
+                <div>CI: <%= responsable_ci %></div>
+            </td>
+
+            <!-- Firma del usuario receptor a la derecha -->
+            <td style="width: 50%; text-align: center; vertical-align: top;">
+                <div style="margin-bottom: 10px;">........................................................................</div>
+                <div><%= area %></div>
+                <div> Nombre: <%= usuario %></div>
+                <div> CI: <%= ci %></div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+
+</html>
+
+

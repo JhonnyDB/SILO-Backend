@@ -1,0 +1,188 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+<head>
+	
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1"/>
+	<title>PDF REINGRESO</title>
+	
+	<style>
+		table {
+			border-collapse: collapse; 
+		}
+		table td, table th {
+			padding: 5px; 
+			text-align: center; 
+		}
+	</style>
+	
+</head>
+
+<body>
+<table cellspacing="0" border="0">
+	<colgroup colspan="1" width="75"></colgroup>
+	<colgroup colspan="2" width="75"></colgroup>
+	<colgroup colspan="3" width="75"></colgroup>
+	<colgroup colspan="4" width="75"></colgroup>
+	<colgroup colspan="5" width="75"></colgroup>
+	<colgroup colspan="6" width="75"></colgroup>
+	<colgroup colspan="7" width="75"></colgroup>
+	<colgroup colspan="8" width="75"></colgroup>
+	<colgroup colspan="9" width="705"></colgroup>
+
+	<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">FORMULARIO SALIDA DE MATERIALES</font></b></td>
+	    <tr>
+            <td colspan="3" rowspan="3" height="129" align="center" valign="middle" style="border: 1px solid #000;">
+				<img src="{{ logo1Base64 }}" width="75" height="35">
+				<img src="{{ logo2Base64 }}" width="75" height="35">
+			</td>
+			
+			
+            <td colspan="11" align="center" valign="middle" bgcolor="#FFFFFF" style="border: 1px solid #000; border-bottom: #000;">
+                <b><font face="Arial" style="font-size: 6px;" color="#000000">
+                    INSTITUTO NACIONAL DE ESTAD&Iacute;STICA PROYECTO CA - &Aacute;REA DE LOG&Iacute;STICA NACIONAL
+                </font></b>
+            </td>
+            <td colspan="3" rowspan="3" align="center" valign="middle" bgcolor="#E8C3FD" style="border: 1px solid #000">
+                <b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= codigo_formulario %> </font></b>
+            </td>
+            <td colspan="3" rowspan="3" align="center" valign="middle" bgcolor="#BEE395" style="border: 1px solid #000">
+                <b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= form_log %> </font></b>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="11" align="center" valign="middle" bgcolor="#FFFFFF" >
+                <b><font face="Arial" style="font-size: 6px;" color="#000000">REINGRESO DE MATERIALES</font></b>
+            </td>
+        </tr>
+		
+		<div style=" background-color: <%= estado_color %>; padding: 6px; text-align: center; color: white; font-weight: bold;">
+			ESTADO DEL FORMULARIO: <%= estado_entrada_salida %>
+		</div>
+
+        <tr>
+            <td colspan="11" align="center" valign="middle" bgcolor="#FFFFFF" >
+                <b><font face="Arial" style="font-size: 6px;" color="#000000"></font></b>
+            </td>
+        </tr>
+
+		<tr>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=3 height="18" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">AREA PROVEEDORA</font></b></td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 rowspan="2" align="center" valign="middle" bgcolor="#FFFFFF">
+				<b><font face="Arial" style="font-size: 6px;"><%= area_entrega %></font></b>
+			</td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">AREA RECEPTORA</font></b></td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 rowspan="2" align="center" valign="middle" bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;"> <%= area_receptor %> </font></b></td>
+		</tr>
+		
+	<tr>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=3 height="18" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">FECHA DE REINGRESO</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#FFF2CC"><b><font face="Arial" style="font-size: 6px;" color="#000000"><%= fecha_solicitud %></font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">HORA DEL REGISTRO</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFF2CC"><b><font face="Arial" style="font-size: 6px;" color="#000000">  <%= hora_solicitud %> </font></b></td>
+		</tr>
+
+		<tr>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=3 rowspan=2 height="18" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">TOTAL DE MATERIALES REINGRESADOS</font></b></td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">TOTAL DE MATERIALES SOLICITADOS </font></b></td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;" color="#000000">RECEPCIONADAS</font></b></td>
+			</tr>
+		<tr>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"><%= suma_total %></font></b></td>
+			<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="center" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000"><br></font></b></td>
+			</tr>
+
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">DATOS DE MATERIALES INGRESADOS</font></b></td>
+	</tr>
+
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=1 rowspan=2 height="18" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">N&deg;</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 rowspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">NOMBRE DE MATERIAL</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=4 rowspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">CODIGO</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=3 rowspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">MOTIVO DE SALIDA</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=5 rowspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">CANTIDAD DE MATERIALES</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=6 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">ESTADO DE LOS MATERIALES</font></b></td>
+	</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000"  colspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">NUEVO</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000"  colspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">REGULAR</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000"  colspan=2 align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">MALO</font></b></td>
+	</tr>
+
+	<%= materiales %>
+
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">DATOS GENERALES / FIRMAS DE RESPALDO</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 rowspan=2 height="38" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">PERSONA RESPONSABLE DEL AREA DE ENTREGA</font></b></td>
+		</tr>
+	<tr>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Nombre: </font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= nombre_entrega %> <br></font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="left" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000">HORA:</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Departamento:</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= departamento_entrega %> <br></font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=13 rowspan=4 align="center" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000"><br></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Celular: </font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= celular_entrega %> <br></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Cargo:</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= cargo_entrega %> <br></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 rowspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">FECHAS</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 rowspan=2 align="center" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000"><%= fecha_solicitud %></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">FIRMA ENTREGA</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 height="18" align="center" valign=middle bgcolor="#E2F0D9"><b><font face="Arial" style="font-size: 6px;">PERSONA RESPONSABLE DEL AREA DE RECEPCIÓN</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Nombre:  </font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= nombre_receptor %> <br></font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="left" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000">HORA:</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Departamento:</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= departamento_receptor %> <br></font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=13 rowspan=4 align="center" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000"><br></font></b></td>
+		</tr>
+	<tr> 
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Celular: </font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= celular_receptor %> <br></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">Cargo:</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 align="center" valign=middle bgcolor="#FFFFFF"><b><font face="Arial" style="font-size: 6px;" color="#000000"> <%= cargo_receptor %> <br></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=2 rowspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">FECHAS</font></b></td>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=7 rowspan=2 align="center" valign=middle bgcolor="#FBE5D6"><b><font face="Arial" style="font-size: 6px;" color="#000000"><%= fecha_solicitud %></font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=12 align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">FIRMA ENTREGA</font></b></td>
+		</tr>
+	<tr>
+		<td style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000" colspan=20 rowspan=2 height="18" align="center" valign=middle><b><font face="Arial" style="font-size: 6px;" color="#000000">NOTA: El personal a cargo del Instituto Nacional de Estad&iacute;stica, deslinda cualquier responsabilidad por el: control, custodia, cuidado, reparaci&oacute;n u otro por el bien de propiedad del funcionario, siendo de su entera responsabilidad.</font></b></td>
+		</tr>
+	<tr>
+		</tr>
+	
+</table>
+</body>
+
+</html>
